@@ -1,8 +1,7 @@
 # 꿈꾸는 개발자의 스터디
 
-[![Since](https://img.shields.io/badge/since-2024.09.18-333333.svg)]([https://github.com/aivle33-dev-study/cs-study](https://github.com/our-study/able_coding_master))
-
-<br>
+[![Since](https://img.shields.io/badge/since-2024.09.18-333333.svg)](https://github.com/our-study/able_coding_master)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/our-study/able_coding_master/blob/main/LICENSE)
 
 ## 스터디 목적
 
@@ -19,4 +18,3 @@
 | <a href="https://github.com/Lucky-SeoYounghyun"><img src="https://github.com/Lucky-SeoYounghyun.png?size=120" width="120"/></a> | <a href="https://github.com/jhy0285"><img src="https://github.com/jhy0285.png?size=120" width="120"/></a> | <a href="https://github.com/KimYe-Ji"><img src="https://github.com/KimYe-Ji.png?size=120" width="120"/></a> | <a href="https://github.com/S-EK"><img src="https://github.com/S-EK.png?size=120" width="120"/></a> | <a href="https://github.com/Ladaekyung"><img src="https://github.com/Ladaekyung.png?size=120" width="120"/></a> | <a href="https://github.com/seominse"><img src="https://github.com/seominse.png?size=120" width="120"/></a> |
 |:----------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
 |                                            서영현                                                     |                                     조영진                                      |                                       김예지                                       |                               석은규                                  |                                        라대경                                          |                                        서민석                                          |
-
